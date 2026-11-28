@@ -9,7 +9,7 @@
   "Evasion (EDR/AV/AMSI/ETW)": 156,
   "Lateral Movement": 61,
   "Loaders & Injection": 165,
-  "Other": 1803,
+  "Other": 1804,
   "Persistence": 52,
   "Phishing & Initial Access": 39,
   "Privilege Escalation": 32,
@@ -22,11 +22,11 @@
  },
  "discovery_changed": 36,
  "errors": [],
- "finished": "2026-11-28T07:09:30Z",
+ "finished": "2026-11-28T19:55:17Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-11-28T06:57:32Z",
- "tools_total": 3440,
+ "started": "2026-11-28T19:43:20Z",
+ "tools_total": 3441,
  "watched_accounts": 444,
- "watchlist_changed": 732
+ "watchlist_changed": 733
 }
