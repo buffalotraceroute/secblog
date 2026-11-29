@@ -6,10 +6,10 @@
   "C2 Frameworks & Agents": 662,
   "Cloud": 116,
   "Credential Access": 81,
-  "Evasion (EDR/AV/AMSI/ETW)": 156,
+  "Evasion (EDR/AV/AMSI/ETW)": 157,
   "Lateral Movement": 61,
   "Loaders & Injection": 166,
-  "Other": 1805,
+  "Other": 1814,
   "Persistence": 52,
   "Phishing & Initial Access": 39,
   "Privilege Escalation": 32,
@@ -20,13 +20,13 @@
   "awesome-bof": 484,
   "cs-community-kit": 152
  },
- "discovery_changed": 35,
+ "discovery_changed": 39,
  "errors": [],
- "finished": "2026-11-29T06:35:36Z",
+ "finished": "2026-11-29T20:20:13Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-11-29T06:24:15Z",
- "tools_total": 3444,
+ "started": "2026-11-29T20:08:37Z",
+ "tools_total": 3454,
  "watched_accounts": 444,
- "watchlist_changed": 730
+ "watchlist_changed": 736
 }
