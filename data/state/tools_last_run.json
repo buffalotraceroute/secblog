@@ -8,25 +8,25 @@
   "Credential Access": 81,
   "Evasion (EDR/AV/AMSI/ETW)": 156,
   "Lateral Movement": 61,
-  "Loaders & Injection": 165,
-  "Other": 1804,
+  "Loaders & Injection": 166,
+  "Other": 1805,
   "Persistence": 52,
   "Phishing & Initial Access": 39,
   "Privilege Escalation": 32,
-  "Recon & Scanning": 180
+  "Recon & Scanning": 181
  },
  "curated_changed": 620,
  "curated_counts": {
   "awesome-bof": 484,
   "cs-community-kit": 152
  },
- "discovery_changed": 36,
+ "discovery_changed": 35,
  "errors": [],
- "finished": "2026-11-28T19:55:17Z",
+ "finished": "2026-11-29T06:35:36Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-11-28T19:43:20Z",
- "tools_total": 3441,
+ "started": "2026-11-29T06:24:15Z",
+ "tools_total": 3444,
  "watched_accounts": 444,
- "watchlist_changed": 733
+ "watchlist_changed": 730
 }
