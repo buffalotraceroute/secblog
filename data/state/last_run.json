@@ -8,6 +8,7 @@
   "blog-2h0ng": "no feeds configured",
   "blog-assetnote": "no feeds configured",
   "blog-felixm": "no feeds configured",
+  "blog-fndsec": "https://blog.fndsec.net/feed/: HTTP 404",
   "blog-fox-it": "https://blog.fox-it.com/feed/: HTTP 404",
   "blog-k3170makan": "https://blog.k3170makan.com/feeds/posts/default: network error",
   "blog-kyleavery": "https://kyleavery.com/index.xml: HTTP 404",
@@ -68,13 +69,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-02T01:40:15Z",
+ "finished": "2026-12-03T06:37:50Z",
  "summary": {
-  "failed": 67,
-  "posts_new": 366,
-  "posts_seen": 3276,
+  "failed": 68,
+  "posts_new": 82,
+  "posts_seen": 2867,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 348
+  "succeeded": 347
  }
 }
