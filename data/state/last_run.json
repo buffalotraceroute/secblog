@@ -9,7 +9,6 @@
   "blog-assetnote": "no feeds configured",
   "blog-felixm": "no feeds configured",
   "blog-fox-it": "https://blog.fox-it.com/feed/: HTTP 404",
-  "blog-harmj0y": "https://blog.harmj0y.net/feed/: HTTP 415",
   "blog-k3170makan": "https://blog.k3170makan.com/feeds/posts/default: network error",
   "blog-kyleavery": "https://kyleavery.com/index.xml: HTTP 404",
   "blog-lexfo": "no feeds configured",
@@ -27,10 +26,8 @@
   "fhlipzero": "no feeds configured",
   "fourcore": "no feeds configured",
   "fuzzysecurity": "no feeds configured",
-  "hackingarticles": "https://www.hackingarticles.in/feed/: HTTP 415",
   "hawktrace": "https://hawktrace.com/index.xml: HTTP 404",
   "hulkops-blog": "no feeds configured",
-  "jellevergeer": "https://jellevergeer.com/feed/: HTTP 415",
   "jprx": "no feeds configured",
   "kiddo-pwn-blog": "https://kiddo-pwn.github.io/blog/index.xml: HTTP 404",
   "labs-f-secure": "no feeds configured",
@@ -54,7 +51,6 @@
   "red-0xbad53c": "no feeds configured",
   "remotethreat": "no feeds configured",
   "research-securitum": "no feeds configured",
-  "revers-engineering": "https://revers.engineering/feed/: HTTP 415",
   "ropgadget-sections-html": "no feeds configured",
   "ryan-framinan": "https://ryan.framinan.net/index.xml: HTTP 404",
   "scannell": "no feeds configured",
@@ -71,13 +67,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-04T20:30:23Z",
+ "finished": "2026-12-05T06:46:31Z",
  "summary": {
-  "failed": 70,
-  "posts_new": 19,
-  "posts_seen": 2634,
+  "failed": 66,
+  "posts_new": 25,
+  "posts_seen": 2664,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 345
+  "succeeded": 349
  }
 }
