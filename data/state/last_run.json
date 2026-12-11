@@ -3,6 +3,7 @@
   "3nailsinfosec-knowledge": "no feeds configured",
   "akamai-blog-security-research": "no feeds configured",
   "aptw": "no feeds configured",
+  "arielkoren": "https://arielkoren.com/feed.xml: network error",
   "atredis": "https://www.atredis.com/blog-posts?format=rss: HTTP 404",
   "bitsadm-in": "no feeds configured",
   "blog-2h0ng": "no feeds configured",
@@ -68,13 +69,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-10T13:44:01Z",
+ "finished": "2026-12-11T09:00:34Z",
  "summary": {
-  "failed": 67,
-  "posts_new": 49,
-  "posts_seen": 2364,
+  "failed": 68,
+  "posts_new": 26,
+  "posts_seen": 2889,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 348
+  "succeeded": 347
  }
 }
