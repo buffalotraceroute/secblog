@@ -67,11 +67,11 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-14T07:30:15Z",
+ "finished": "2026-12-14T22:02:17Z",
  "summary": {
   "failed": 66,
-  "posts_new": 2,
-  "posts_seen": 2379,
+  "posts_new": 674,
+  "posts_seen": 2624,
   "skipped_dead": 51,
   "sources": 466,
   "succeeded": 349
