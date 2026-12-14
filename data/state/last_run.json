@@ -46,7 +46,6 @@
   "phrozen": "no feeds configured",
   "positronsecurity": "no feeds configured",
   "print3m": "no feeds configured",
-  "pwning": "https://pwning.tech/rss/: network error",
   "r-tec": "no feeds configured",
   "rack911labs": "no feeds configured",
   "red-0xbad53c": "no feeds configured",
@@ -68,13 +67,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-13T12:24:15Z",
+ "finished": "2026-12-14T07:30:15Z",
  "summary": {
-  "failed": 67,
-  "posts_new": 1,
-  "posts_seen": 2237,
+  "failed": 66,
+  "posts_new": 2,
+  "posts_seen": 2379,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 348
+  "succeeded": 349
  }
 }
