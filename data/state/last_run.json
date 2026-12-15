@@ -17,6 +17,7 @@
   "bytecode77": "no feeds configured",
   "contextis-us-blog": "no feeds configured",
   "darkrelay": "no feeds configured",
+  "depthsecurity": "https://www.depthsecurity.com/feed/: network error",
   "devilinside-categories-resources": "no feeds configured",
   "disrel": "no feeds configured",
   "dumpco": "no feeds configured",
@@ -35,6 +36,7 @@
   "maxwelldulin": "no feeds configured",
   "mdsec": "https://www.mdsec.co.uk/feed/: HTTP 522",
   "medium-securityshenaningans": "https://medium.com/feed/@securityshenaningans: HTTP 404",
+  "naksyn": "https://www.naksyn.com/atom.xml: HTTP 522",
   "necromancerlabs-research-papers": "no feeds configured",
   "nullsecurity": "no feeds configured",
   "octagon": "no feeds configured",
@@ -67,13 +69,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-14T22:02:17Z",
+ "finished": "2026-12-15T09:46:01Z",
  "summary": {
-  "failed": 66,
-  "posts_new": 674,
-  "posts_seen": 2624,
+  "failed": 68,
+  "posts_new": 261,
+  "posts_seen": 2613,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 349
+  "succeeded": 347
  }
 }

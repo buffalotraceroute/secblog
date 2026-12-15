@@ -9,27 +9,24 @@
   "Evasion (EDR/AV/AMSI/ETW)": 160,
   "Lateral Movement": 61,
   "Loaders & Injection": 168,
-  "Other": 1900,
+  "Other": 1902,
   "Persistence": 52,
   "Phishing & Initial Access": 40,
   "Privilege Escalation": 32,
   "Recon & Scanning": 187
  },
- "curated_changed": 618,
+ "curated_changed": 619,
  "curated_counts": {
   "awesome-bof": 483,
   "cs-community-kit": 152
  },
- "discovery_changed": 22,
- "errors": [
-  "/users/vaq130/repos: Server disconnected without sending a response.",
-  "/repos/0xGunrunner/Set-Password-Auth-BOF: Server disconnected without sending a response."
- ],
- "finished": "2026-12-14T22:11:18Z",
+ "discovery_changed": 21,
+ "errors": [],
+ "finished": "2026-12-15T09:53:40Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-12-14T22:02:17Z",
- "tools_total": 3560,
+ "started": "2026-12-15T09:46:01Z",
+ "tools_total": 3562,
  "watched_accounts": 444,
- "watchlist_changed": 786
+ "watchlist_changed": 785
 }
