@@ -1589,7 +1589,62 @@
    "login": "Hackcraft-Labs",
    "type": "org",
    "via_curated": true
+  },
+  {
+   "login": "zachmarmolejo",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "sidharth-v-s",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "no-samsepi0l",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "lxdwnpiper",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "twseptian",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "delta-plus",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "stillbigjosh",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "ctrgrb",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "SECFORCE",
+   "type": "org",
+   "via_curated": true
+  },
+  {
+   "login": "benpturner",
+   "type": "user",
+   "via_curated": true
+  },
+  {
+   "login": "rtj-dev",
+   "type": "user",
+   "via_curated": true
   }
  ],
- "updated": "2026-11-05T14:33:56Z"
+ "updated": "2026-12-17T12:46:25Z"
 }
