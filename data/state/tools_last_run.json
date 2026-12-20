@@ -7,9 +7,9 @@
   "Cloud": 120,
   "Credential Access": 82,
   "Evasion (EDR/AV/AMSI/ETW)": 218,
-  "Lateral Movement": 66,
+  "Lateral Movement": 67,
   "Loaders & Injection": 193,
-  "Other": 1956,
+  "Other": 1969,
   "Persistence": 56,
   "Phishing & Initial Access": 40,
   "Privilege Escalation": 33,
@@ -22,11 +22,11 @@
  },
  "discovery_changed": 12,
  "errors": [],
- "finished": "2026-12-20T17:06:09Z",
+ "finished": "2026-12-20T21:21:22Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-12-20T17:00:28Z",
- "tools_total": 3693,
+ "started": "2026-12-20T21:16:05Z",
+ "tools_total": 3707,
  "watched_accounts": 455,
- "watchlist_changed": 875
+ "watchlist_changed": 889
 }
