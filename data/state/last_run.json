@@ -65,16 +65,15 @@
   "watchfulip": "https://watchfulip.github.io/feed.xml: HTTP 404",
   "xanthus": "no feeds configured",
   "xret2pwn": "no feeds configured",
-  "zerodayinitiative": "https://www.zerodayinitiative.com/blog?format=rss: HTTP 502",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-22T22:50:52Z",
+ "finished": "2026-12-23T05:20:19Z",
  "summary": {
-  "failed": 67,
-  "posts_new": 54,
-  "posts_seen": 2512,
+  "failed": 66,
+  "posts_new": 31,
+  "posts_seen": 2295,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 348
+  "succeeded": 349
  }
 }
