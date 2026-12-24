@@ -1,6 +1,5 @@
 {
  "errors": {
-  "0dayfans": "https://0dayfans.com/feed.rss: network error",
   "3nailsinfosec-knowledge": "no feeds configured",
   "akamai-blog-security-research": "no feeds configured",
   "aptw": "no feeds configured",
@@ -31,7 +30,6 @@
   "fuzzysecurity": "no feeds configured",
   "hackingarticles": "https://www.hackingarticles.in/feed/: HTTP 415",
   "hawktrace": "https://hawktrace.com/index.xml: HTTP 404",
-  "hexacorn": "https://www.hexacorn.com/blog/feed/: network error",
   "hulkops-blog": "no feeds configured",
   "jellevergeer": "https://jellevergeer.com/feed/: HTTP 415",
   "jprx": "no feeds configured",
@@ -65,7 +63,6 @@
   "securitylab-github": "no feeds configured",
   "stmxcsr": "no feeds configured",
   "suid-research-html": "no feeds configured",
-  "symbolcrash": "https://www.symbolcrash.com/feed/: network error",
   "themittenmac": "no feeds configured",
   "thespanner": "no feeds configured",
   "trendmicro-en-us-research-html": "no feeds configured",
@@ -75,13 +72,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-23T22:41:55Z",
+ "finished": "2026-12-24T05:26:08Z",
  "summary": {
-  "failed": 74,
-  "posts_new": 6,
-  "posts_seen": 2480,
+  "failed": 71,
+  "posts_new": 1,
+  "posts_seen": 2125,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 341
+  "succeeded": 344
  }
 }
