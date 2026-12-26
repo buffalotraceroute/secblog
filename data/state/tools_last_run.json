@@ -9,7 +9,7 @@
   "Evasion (EDR/AV/AMSI/ETW)": 218,
   "Lateral Movement": 67,
   "Loaders & Injection": 194,
-  "Other": 1986,
+  "Other": 1987,
   "Persistence": 56,
   "Phishing & Initial Access": 40,
   "Privilege Escalation": 33,
@@ -20,15 +20,13 @@
   "awesome-bof": 497,
   "cs-community-kit": 152
  },
- "discovery_changed": 24,
- "errors": [
-  "/repos/Cobalt-Strike/community_kit/contents/tracked_repos.txt: Server disconnected without sending a response."
- ],
- "finished": "2026-12-25T22:42:10Z",
+ "discovery_changed": 22,
+ "errors": [],
+ "finished": "2026-12-26T05:12:38Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-12-25T22:36:28Z",
- "tools_total": 3729,
+ "started": "2026-12-26T05:07:09Z",
+ "tools_total": 3730,
  "watched_accounts": 455,
  "watchlist_changed": 869
 }
