@@ -18,6 +18,7 @@
   "bytecode77": "no feeds configured",
   "contextis-us-blog": "no feeds configured",
   "darkrelay": "no feeds configured",
+  "depthsecurity": "https://www.depthsecurity.com/feed/: network error",
   "devilinside-categories-resources": "no feeds configured",
   "disrel": "no feeds configured",
   "dumpco": "no feeds configured",
@@ -69,13 +70,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-27T04:54:56Z",
+ "finished": "2026-12-27T12:51:56Z",
  "summary": {
-  "failed": 68,
+  "failed": 69,
   "posts_new": 0,
-  "posts_seen": 2043,
+  "posts_seen": 2045,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 347
+  "succeeded": 346
  }
 }
