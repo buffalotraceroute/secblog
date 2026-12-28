@@ -1,6 +1,6 @@
 {
  "0dayfans": {
-  "feed_page": 10,
+  "feed_page": 11,
   "sitemap_urls": 0
  },
  "0reg": {
@@ -73,16 +73,16 @@
   "sitemap_urls": 0
  },
  "ad-995-group": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 0
  },
  "adepts-of0x": {
-  "feed_page": 5,
-  "sitemap_urls": 54
+  "feed_page": 6,
+  "sitemap_urls": 56
  },
  "adnanthekhan": {
-  "feed_page": 3,
-  "sitemap_urls": 36
+  "feed_page": 4,
+  "sitemap_urls": 38
  },
  "aff-wg": {
   "feed_page": 4,
@@ -101,7 +101,7 @@
   "wp_done": true
  },
  "alteredsecurity": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 56
  },
  "amitschendel": {
@@ -112,7 +112,7 @@
   "sitemap_urls": 0
  },
  "arashparsa": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 32
  },
  "archcloudlabs": {
@@ -124,8 +124,8 @@
   "sitemap_urls": 0
  },
  "arielkoren": {
-  "feed_page": 12,
-  "sitemap_urls": 34
+  "feed_page": 13,
+  "sitemap_urls": 36
  },
  "atredis": {
   "sitemap_urls": 0
@@ -138,7 +138,7 @@
   "sitemap_urls": 0
  },
  "badoption-eu": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 62
  },
  "bencteux": {
@@ -146,7 +146,7 @@
   "sitemap_urls": 76
  },
  "billdemirkapi": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 34
  },
  "birb007-blog": {
@@ -159,8 +159,8 @@
   "sitemap_urls": 0
  },
  "blackhillsinfosec": {
-  "feed_page": 12,
-  "sitemap_urls": 2246
+  "feed_page": 13,
+  "sitemap_urls": 2244
  },
  "blacksnufkin": {
   "feed_page": 3,
@@ -193,7 +193,7 @@
   "wp_done": true
  },
  "blog-cloudflare": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 2500
  },
  "blog-cobaltstrike": {
@@ -254,7 +254,7 @@
   "sitemap_urls": 0
  },
  "blog-google-threat-analysis-group": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 2500
  },
  "blog-grimm-co": {
@@ -275,7 +275,7 @@
   "wp_done": true
  },
  "blog-isosceles": {
-  "feed_page": 10,
+  "feed_page": 11,
   "sitemap_urls": 20
  },
  "blog-k3170makan": {
@@ -321,7 +321,7 @@
   "sitemap_urls": 0
  },
  "blog-quarkslab": {
-  "feed_page": 7,
+  "feed_page": 8,
   "sitemap_urls": 0
  },
  "blog-quickbreach": {
@@ -370,7 +370,7 @@
   "sitemap_urls": 0
  },
  "blog-sonarsource": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 0
  },
  "blog-stratumsecurity": {
@@ -401,7 +401,7 @@
   "sitemap_urls": 38
  },
  "blog-zsec": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 342
  },
  "bohops": {
@@ -431,7 +431,7 @@
   "sitemap_urls": 12
  },
  "bruteratel": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 64
  },
  "brycx": {
@@ -449,14 +449,14 @@
   "sitemap_urls": 0
  },
  "cedowens-medium": {
-  "feed_page": 12
+  "feed_page": 13
  },
  "certego-en-news": {
-  "feed_page": 8,
+  "feed_page": 9,
   "sitemap_urls": 936
  },
  "certitude-blog-en": {
-  "feed_page": 22,
+  "feed_page": 23,
   "sitemap_urls": 474
  },
  "chadduffey": {
@@ -464,19 +464,19 @@
   "sitemap_urls": 298
  },
  "cicada8": {
-  "feed_page": 11
+  "feed_page": 12
  },
  "cipherdyne-blog-index-html": {
   "feed_page": 3,
   "sitemap_urls": 0
  },
  "clearbluejar": {
-  "feed_page": 5,
+  "feed_page": 6,
   "sitemap_urls": 42
  },
  "cocomelonc": {
-  "feed_page": 11,
-  "sitemap_urls": 484
+  "feed_page": 12,
+  "sitemap_urls": 488
  },
  "code-white": {
   "feed_page": 101,
@@ -529,8 +529,8 @@
   "sitemap_urls": 4
  },
  "darknavy": {
-  "feed_page": 8,
-  "sitemap_urls": 284
+  "feed_page": 9,
+  "sitemap_urls": 286
  },
  "darkrelay": {
   "sitemap_urls": 384
@@ -540,21 +540,21 @@
  },
  "datadog-securitylabs": {
   "feed_page": 9,
-  "sitemap_urls": 548
+  "sitemap_urls": 550
  },
  "dazzyddos": {
   "feed_page": 3,
   "sitemap_urls": 22
  },
  "debugactiveprocess-medium": {
-  "feed_page": 12
+  "feed_page": 13
  },
  "decoder-cloud": {
   "feed_page": 9,
   "sitemap_urls": 0
  },
  "deepinstinct": {
-  "feed_page": 6,
+  "feed_page": 7,
   "sitemap_urls": 1354
  },
  "denniskniep": {
@@ -567,17 +567,17 @@
   "wp_done": true
  },
  "desi-jarvis-medium": {
-  "feed_page": 12
+  "feed_page": 13
  },
  "devco": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 318
  },
  "devilinside-categories-resources": {
   "sitemap_urls": 154
  },
  "dfir": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 172
  },
  "digeex": {
@@ -613,14 +613,14 @@
   "cdx_error": "HTTP 404"
  },
  "dtm": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 28
  },
  "dumpco": {
   "sitemap_urls": 0
  },
  "eddiez": {
-  "feed_page": 6,
+  "feed_page": 7,
   "sitemap_urls": 14
  },
  "edermi": {
@@ -628,14 +628,14 @@
   "sitemap_urls": 24
  },
  "ehpus": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 12
  },
  "elastic-security-research": {
   "cdx_error": "HTTP 404"
  },
  "elttam": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 84
  },
  "embracethered": {
@@ -643,7 +643,7 @@
   "sitemap_urls": 0
  },
  "en-hackndo": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 100
  },
  "etenal-archives-category-blog": {
@@ -666,7 +666,7 @@
   "sitemap_urls": 0
  },
  "evilsocket": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 138
  },
  "exandroid": {
@@ -699,12 +699,12 @@
   "wp_done": true
  },
  "fitretech": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 4
  },
  "flatt": {
   "feed_page": 4,
-  "sitemap_urls": 1240
+  "sitemap_urls": 1182
  },
  "fluxsec-red": {
   "feed_page": 4,
@@ -764,15 +764,15 @@
   "wp_done": true
  },
  "gynvael-coldwind-pl": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 0
  },
  "h0mbre": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 0
  },
  "hackcompute": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 4
  },
  "hackingarticles": {
@@ -790,7 +790,7 @@
   "sitemap_urls": 30
  },
  "haxx-in": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 20
  },
  "hexacorn": {
@@ -812,7 +812,7 @@
   "sitemap_urls": 6
  },
  "hunters-en-blog-tag-research": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 292
  },
  "icyguider": {
@@ -824,7 +824,7 @@
   "sitemap_urls": 0
  },
  "ifcr": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 16
  },
  "igor-blue": {
@@ -846,25 +846,25 @@
   "sitemap_urls": 2
  },
  "infosec-tirol": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 138
  },
  "infosecnoodle": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 8
  },
  "insomniasec": {
   "cdx_error": "HTTP 404"
  },
  "inthecyber": {
-  "feed_page": 11,
-  "sitemap_urls": 108
+  "feed_page": 12,
+  "sitemap_urls": 110
  },
  "its-a-feature": {
   "cdx_error": "HTTP 404"
  },
  "iximiuz-en": {
-  "feed_page": 14,
+  "feed_page": 15,
   "sitemap_urls": 2500
  },
  "jackson-t": {
@@ -919,7 +919,7 @@
   "sitemap_urls": 0
  },
  "kqx-post": {
-  "feed_page": 9,
+  "feed_page": 10,
   "sitemap_urls": 48
  },
  "kr0tt": {
@@ -930,14 +930,14 @@
   "cdx_error": "HTTP 404"
  },
  "krebsonsecurity": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 2500
  },
  "labs-bishopfox": {
   "cdx_error": "HTTP 404"
  },
  "labs-detectify": {
-  "feed_page": 6,
+  "feed_page": 7,
   "sitemap_urls": 450
  },
  "labs-f-secure": {
@@ -961,11 +961,11 @@
   "cdx_error": "HTTP 404"
  },
  "labs-sentinelone": {
-  "feed_page": 12,
+  "feed_page": 13,
   "sitemap_urls": 0
  },
  "labs-watchtowr": {
-  "feed_page": 10,
+  "feed_page": 11,
   "sitemap_urls": 212
  },
  "landave": {
@@ -981,7 +981,7 @@
   "sitemap_urls": 0
  },
  "levelblue-spiderlabs": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 2500
  },
  "lockboxx": {
@@ -1013,7 +1013,7 @@
   "sitemap_urls": 30
  },
  "mac4n6": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 322
  },
  "macrosec-index-php-blog": {
@@ -1039,11 +1039,11 @@
   "sitemap_urls": 0
  },
  "malwaretech": {
-  "feed_page": 4,
+  "feed_page": 5,
   "sitemap_urls": 0
  },
  "mandiant-gti": {
-  "feed_page": 11,
+  "feed_page": 12,
   "sitemap_urls": 2500
  },
  "matteomalvica": {
