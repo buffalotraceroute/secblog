@@ -2,8 +2,8 @@
  "authenticated": true,
  "by_category": {
   "Active Directory": 217,
-  "BOFs": 622,
-  "C2 Frameworks & Agents": 736,
+  "BOFs": 623,
+  "C2 Frameworks & Agents": 737,
   "Cloud": 121,
   "Credential Access": 82,
   "Evasion (EDR/AV/AMSI/ETW)": 218,
@@ -22,11 +22,11 @@
  },
  "discovery_changed": 23,
  "errors": [],
- "finished": "2026-12-28T14:17:08Z",
+ "finished": "2026-12-28T15:59:38Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-12-28T14:10:44Z",
- "tools_total": 3736,
+ "started": "2026-12-28T15:53:36Z",
+ "tools_total": 3737,
  "watched_accounts": 455,
- "watchlist_changed": 867
+ "watchlist_changed": 868
 }

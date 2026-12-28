@@ -64,18 +64,17 @@
   "trendmicro-en-us-research-html": "no feeds configured",
   "vice-en-topic-hacking": "no feeds configured",
   "watchfulip": "https://watchfulip.github.io/feed.xml: HTTP 404",
-  "whiteknightlabs": "https://whiteknightlabs.com/feed/: network error",
   "xanthus": "no feeds configured",
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-28T14:10:44Z",
+ "finished": "2026-12-28T15:53:36Z",
  "summary": {
-  "failed": 68,
-  "posts_new": 580,
-  "posts_seen": 2399,
+  "failed": 67,
+  "posts_new": 53,
+  "posts_seen": 2608,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 347
+  "succeeded": 348
  }
 }
