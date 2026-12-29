@@ -1,15 +1,15 @@
 {
  "authenticated": true,
  "by_category": {
-  "Active Directory": 217,
+  "Active Directory": 218,
   "BOFs": 623,
   "C2 Frameworks & Agents": 737,
   "Cloud": 121,
   "Credential Access": 82,
-  "Evasion (EDR/AV/AMSI/ETW)": 218,
+  "Evasion (EDR/AV/AMSI/ETW)": 219,
   "Lateral Movement": 67,
   "Loaders & Injection": 194,
-  "Other": 1999,
+  "Other": 2012,
   "Persistence": 56,
   "Phishing & Initial Access": 40,
   "Privilege Escalation": 33,
@@ -20,13 +20,15 @@
   "awesome-bof": 497,
   "cs-community-kit": 152
  },
- "discovery_changed": 19,
- "errors": [],
- "finished": "2026-12-29T14:50:21Z",
+ "discovery_changed": 21,
+ "errors": [
+  "/users/sec-consult/repos: Server disconnected without sending a response."
+ ],
+ "finished": "2026-12-29T23:21:23Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-12-29T14:44:21Z",
- "tools_total": 3744,
+ "started": "2026-12-29T23:15:36Z",
+ "tools_total": 3759,
  "watched_accounts": 455,
- "watchlist_changed": 866
+ "watchlist_changed": 879
 }
