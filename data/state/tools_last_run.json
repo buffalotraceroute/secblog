@@ -2,14 +2,14 @@
  "authenticated": true,
  "by_category": {
   "Active Directory": 218,
-  "BOFs": 623,
+  "BOFs": 624,
   "C2 Frameworks & Agents": 737,
   "Cloud": 121,
   "Credential Access": 82,
   "Evasion (EDR/AV/AMSI/ETW)": 219,
   "Lateral Movement": 67,
   "Loaders & Injection": 194,
-  "Other": 2014,
+  "Other": 2015,
   "Persistence": 56,
   "Phishing & Initial Access": 40,
   "Privilege Escalation": 33,
@@ -22,11 +22,11 @@
  },
  "discovery_changed": 18,
  "errors": [],
- "finished": "2026-12-30T05:38:56Z",
+ "finished": "2026-12-30T13:58:06Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-12-30T05:33:16Z",
- "tools_total": 3761,
+ "started": "2026-12-30T13:51:54Z",
+ "tools_total": 3763,
  "watched_accounts": 455,
- "watchlist_changed": 851
+ "watchlist_changed": 853
 }
