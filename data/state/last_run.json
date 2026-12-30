@@ -32,7 +32,6 @@
   "kiddo-pwn-blog": "https://kiddo-pwn.github.io/blog/index.xml: HTTP 404",
   "labs-f-secure": "no feeds configured",
   "labs-nettitude-new": "no feeds configured",
-  "landave": "https://landave.io/post/index.xml: network error",
   "maxwelldulin": "no feeds configured",
   "mdsec": "https://www.mdsec.co.uk/feed/: HTTP 522",
   "medium-securityshenaningans": "https://medium.com/feed/@securityshenaningans: HTTP 404",
@@ -69,13 +68,13 @@
   "xret2pwn": "no feeds configured",
   "zeroperil": "no feeds configured"
  },
- "finished": "2026-12-29T23:15:36Z",
+ "finished": "2026-12-30T05:33:16Z",
  "summary": {
-  "failed": 68,
-  "posts_new": 44,
-  "posts_seen": 2656,
+  "failed": 67,
+  "posts_new": 11,
+  "posts_seen": 2289,
   "skipped_dead": 51,
   "sources": 466,
-  "succeeded": 347
+  "succeeded": 348
  }
 }
