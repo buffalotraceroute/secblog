@@ -8,7 +8,7 @@
   "Credential Access": 82,
   "Evasion (EDR/AV/AMSI/ETW)": 219,
   "Lateral Movement": 68,
-  "Loaders & Injection": 194,
+  "Loaders & Injection": 195,
   "Other": 2020,
   "Persistence": 58,
   "Phishing & Initial Access": 40,
@@ -20,13 +20,13 @@
   "awesome-bof": 497,
   "cs-community-kit": 152
  },
- "discovery_changed": 21,
+ "discovery_changed": 22,
  "errors": [],
- "finished": "2026-12-31T23:22:54Z",
+ "finished": "2027-01-01T06:01:04Z",
  "new_watch_owners": 0,
  "seed": false,
- "started": "2026-12-31T23:17:10Z",
- "tools_total": 3773,
+ "started": "2027-01-01T05:55:39Z",
+ "tools_total": 3774,
  "watched_accounts": 455,
  "watchlist_changed": 841
 }
